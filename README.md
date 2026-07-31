@@ -7,7 +7,7 @@
 클라이언트 입력부터 서버 권한 검증, 상태 복제, UI 반영까지  
 게임플레이 시스템의 전체 흐름을 설계하고 구현하는 데 관심이 있습니다.
 
-[![GitHub](https://img.shields.io/badge/GitHub-dpdnjs512-181717?style=for-the-badge&logo=github)](https://github.com/dpdnjs512)
+[![GitHub](https://img.shields.io/badge/GitHub-dpdnjs512-181717?style=for-the-badge&logo=github)](https://github.com/dpdnjs512) [![Email](https://img.shields.io/badge/EMAIL-dpdnjs512%40naver.com-EA4335?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:dpdnjs512@naver.com) [![Phone](https://img.shields.io/badge/PHONE-010--7746--5935-00C853?style=for-the-badge)](tel:+821077465935)
 
 </div>
 
@@ -46,23 +46,3 @@
 | **[BangSquad](https://github.com/dpdnjs512/BangSquad)** | 4인 협동 액션 RPG의 세션·로비·스테이지 전환과 멀티플레이 상태 동기화 | Unreal Engine 5.5, C++, Listen Server, Replication, OnlineSubsystem |
 | **[Pokémon Z-A Prototype](https://github.com/dpdnjs512/PokemonZA_Demo)** | 파트너 포켓몬, 락온, 야생 AI, Data-Driven GAS 전투를 구현한 개인 프로토타입 | Unreal Engine 5.6, C++, Blueprint, GAS, Behavior Tree |
 | **[CathedralBattle](https://github.com/dpdnjs512/CatheralBattle)** | 데이터 기반 스킬과 애니메이션 공격 판정을 구현한 3인칭 판타지 액션 RPG | Unreal Engine 5.3, C++, Blueprint, UMG |
-
----
-
-## 🔍 What I Focus On
-
-- 서버 권한 기반 멀티플레이 로직과 일관된 상태 동기화
-- 재사용 가능한 데이터 기반 전투·스킬 시스템
-- Behavior Tree와 AI Perception을 활용한 게임플레이 AI
-- Delegate를 활용한 게임 로직과 UI의 느슨한 결합
-- 문제 원인과 개선 결과를 코드와 문서로 명확하게 전달하기
-
----
-
-<div align="center">
-
-### 📫 Contact
-
-[![GitHub](https://img.shields.io/badge/dpdnjs512-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dpdnjs512)
-
-</div>
