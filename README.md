@@ -1,7 +1,6 @@
 <div align="center">
 
 # 안녕하세요!
-
 ## 개발자 정예원입니다.
 
 [![GitHub](https://img.shields.io/badge/GitHub-dpdnjs512-181717?style=for-the-badge&logo=github)](https://github.com/dpdnjs512) [![Email](https://img.shields.io/badge/EMAIL-dpdnjs512%40naver.com-EA4335?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:dpdnjs512@naver.com) [![Phone](https://img.shields.io/badge/PHONE-010--7746--5935-00C853?style=for-the-badge)](tel:+821077465935)
